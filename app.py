@@ -100,10 +100,10 @@ st.markdown("""
 # BARRA LATERAL CON IMAGEN E INFO
 # ---------------------------------------
 with st.sidebar:
-    st.image(
-        "https://unsplash.com",
-        use_container_width=True
-    )
+    ruta_logo = Path(__file__).parent / "logo_unt.png"
+    if ruta_logo.exists():
+        st.image(str(ruta_logo), use_container_width=True
+                )
     st.markdown("### 🏫 Acerca del Sistema")
     st.write(
         "Esta herramienta utiliza algoritmos de **Machine Learning** "
